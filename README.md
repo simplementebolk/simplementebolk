@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Enzo</h1>
-<h3 align="center">League player and Computer Engineering Student</h3>
+<h3 align="center">Computer Engineer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=simplementebolk&label=Profile%20views&color=0e75b6&style=flat" alt="simplementebolk" /> </p>
 
@@ -7,11 +7,7 @@
 
 - 🌱 I’m currently learning **Spring Boot**
 
-- 📝 If you're lucky, you'll find me streaming on [twitch.tv/bolkuwu](twitch.tv/bolkuwu)
-
 - 📫 How to reach me **enzoaraya.dev@gmail.com*
-
-- ⚡ Fun fact **i love cats :S**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
