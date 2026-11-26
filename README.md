@@ -7,7 +7,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://www.linkedin.com/in/enzo-rodrigo-damian-araya-venegas-b655062a0/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Enzo Rodrigo Damian Araya Venegas" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/enzoarayadev/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Enzo Rodrigo Damian Araya Venegas" height="30" width="40" /></a>
 <a href="https://discord.gg/RR9WMjHj6u" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="RR9WMjHj6u" height="30" width="40" /></a>
 </p>
 
